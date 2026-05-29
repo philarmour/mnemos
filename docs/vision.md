@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Agentic Memory Project is an effort to design and build a persistent, extensible, agent-assisted cognitive system that augments human memory, reflection, prioritization, and synthesis.
+The Agentic Memory Project (mnemos) is an effort to design and build a persistent, extensible, agent-assisted cognitive system that augments human memory, reflection, prioritization, and synthesis.
 
 The system is intended to function as an externalized cognitive layer:
 - capturing information with minimal friction,
